@@ -1,5 +1,5 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=1e2a44&height=190&section=header&text=Tejas%20H%20%20%C2%B7%20%20CSE%20'28%20%20%C2%B7%20%20IIIT%20Dharwad&fontColor=c5d3ee&fontSize=33&fontAlignY=42" width="100%" />
-
+ 
 <div align="center">
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=C9D1D9&center=true&vCenter=true&width=600&height=40&lines=Backend+%26+Distributed+Systems+Enthusiast;I+design+for+the+failure+mode+first;Open+Source+Contributor+at+Checkstyle;Competitive+Programmer" alt="Typing SVG" /></a>
