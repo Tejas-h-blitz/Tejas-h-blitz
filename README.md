@@ -30,7 +30,7 @@ I actively contribute to open source, and I'm looking for backend and SDE intern
     <li><b>v2:</b> rebuilt to close each documented gap, so every change traces back to a known flaw and not to guesswork</li>
   </ul>
   <sub>TypeScript · AWS Step Functions · DynamoDB · Redis</sub>
-</td>
+</td> 
     <td width="50%" valign="top">
   <h3>Beacon-AI: AI Career Coach</h3>
   <p>A full-stack AI career coaching platform, built solo for HackHazards '26, that helps users prepare for their job search with mock interviews and resume scoring.</p>
